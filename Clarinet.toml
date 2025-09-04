@@ -8,6 +8,11 @@ requirements = []
 [contracts.claims]
 path = 'contracts/claims.clar'
 clarity_version = 3
+epoch = '3.2'
+
+[contracts.oracle]
+path = 'contracts/oracle.clar'
+clarity_version = 3
 epoch = 'latest'
 
 [contracts.policy]
