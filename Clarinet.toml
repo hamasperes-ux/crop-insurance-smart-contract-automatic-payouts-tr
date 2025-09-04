@@ -5,10 +5,15 @@ authors = []
 telemetry = true
 cache_dir = './.cache'
 requirements = []
+[contracts.claims]
+path = 'contracts/claims.clar'
+clarity_version = 3
+epoch = 'latest'
+
 [contracts.policy]
 path = 'contracts/policy.clar'
 clarity_version = 3
-epoch = 'latest'
+epoch = '3.2'
 [repl.analysis]
 passes = ['check_checker']
 
